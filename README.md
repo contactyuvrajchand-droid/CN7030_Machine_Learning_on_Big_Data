@@ -78,11 +78,4 @@ These values are reproduced from the submitted coursework and are not independen
 - TF-IDF and text feature engineering
 - Classification and model evaluation
 
-## Viewing the files
 
-- Open the HTML group coursework in a web browser. Download the file first if GitHub does not render it as expected.
-- Open the weekly portfolio PDF directly in GitHub or download it.
-
-## Notes
-
-This repository preserves the two supplied coursework artefacts. It does not claim that the original submitted files have been converted into standalone, reproducible source-code notebooks. Check the original coursework and your university's submission guidance before sharing publicly.
